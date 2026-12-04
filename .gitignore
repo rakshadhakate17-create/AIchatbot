@@ -1,0 +1,40 @@
+﻿# Secrets and environment variables
+.env
+.env.*
+!.env.example
+!.env.sample
+**/.env
+**/.env.*
+**/application-local.properties
+**/application-secret.properties
+
+# Java / Maven
+**/target/
+**/build/
+**/out/
+
+# Node / Next.js
+**/node_modules/
+**/.next/
+**/dist/
+**/coverage/
+
+# IDE and OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Backup files - do not upload
+**/*.backup
+**/*-backup*
+**/*.bak
+**/*.old
+**/*.orig
+**/*.backup.*
+**/*.bak.*
+
+# TypeScript build cache
+tsconfig.tsbuildinfo
+**/tsconfig.tsbuildinfo
