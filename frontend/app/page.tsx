@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import { Client } from "@stomp/stompjs";
 import {
   apiRequest,
+  WS_BASE_URL,
   type Chat,
   type ChatbotResponse,
   type Message as ApiMessage,
@@ -133,7 +134,7 @@ export default function Home() {
     }
 
     const client = new Client({
-      brokerURL: "ws://localhost:8080/ws",
+      brokerURL: `${WS_BASE_URL}/ws`,
 
       connectHeaders: {
         Authorization: `Bearer ${token}`,

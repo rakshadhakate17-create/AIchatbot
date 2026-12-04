@@ -4,6 +4,7 @@ package com.AIChatbot.backend.config;
 import com.AIChatbot.backend.security.CustomUserDetailsService;
 import com.AIChatbot.backend.security.JwtAuthenticationFilter;
 
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.http.HttpMethod;
@@ -27,6 +28,9 @@ import java.util.List;
 @Configuration
 @EnableWebSecurity
 public class SecurityConfig {
+
+    @Value("${app.cors.allowed-origins:http://localhost:3000,http://localhost:5173}")
+    private String allowedOrigins;
 
     @Bean
     public AuthenticationProvider authenticationProvider(
@@ -106,12 +110,7 @@ public class SecurityConfig {
 
         CorsConfiguration configuration = new CorsConfiguration();
 
-        configuration.setAllowedOrigins(
-    List.of(
-        "http://localhost:3000",
-        "http://localhost:5173"
-    )
-);
+        configuration.setAllowedOrigins(List.of(allowedOrigins.split("\\s*,\\s*")));
 
         configuration.setAllowedMethods(
             List.of("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS")
