@@ -190,3 +190,10 @@ GitHub: [rakshadhakate17-create](https://github.com/rakshadhakate17-create)
 ## 📄 License
 
 This project is available for educational and portfolio purposes. Add a formal open-source license if you intend to permit reuse and redistribution.
+
+## ?? Live Deployment
+
+- **Frontend:** [Visit AI Chatbot](https://ai-chatbot-frontend-5qasmnn9o-full-stack-labs1.vercel.app/)
+- **Backend:** [Visit Spring Boot Backend](https://aichatbot-1-a1dj.onrender.com)
+
+The frontend is deployed on Vercel, and the backend is deployed on Render.
